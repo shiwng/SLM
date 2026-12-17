@@ -3,7 +3,7 @@
 </p>
 <p align="center"><strong>The IDE for training your models.</strong></p>
 <p align="center">Describe the change. Train a candidate. Test it against the original.</p>
-<p align="center"><a href="#install"><img src="figures/install.svg" alt="Install" width="110"></a></p>
+<p align="center"><a href="https://github.com/shiwng/SLM/releases/tag/v2.0.16-preview.1"><img src="figures/install.svg" alt="Install" width="110"></a></p>
 
 ![Improve Model view with the Qwen target, original and candidate scores, and the option to train from examples](figures/improve-model.png)
 
@@ -11,7 +11,9 @@
 
 ## Install
 
-No public installer yet. This repository contains the research README and figures, not the app source.
+[SLM 2.0.16 Preview](https://github.com/shiwng/SLM/releases/tag/v2.0.16-preview.1) is available as a DMG for Apple Silicon Macs (macOS 13 or later).
+
+**Preview:** not notarized and did not pass Gatekeeper in preflight. Do not enter real API keys in agent presets or command fields; they may be stored locally in plaintext. This repository contains the research README and figures, not the app source.
 
 ![A frontier recipe and an editable local model feed the trainer, which produces a frozen candidate](figures/training-loop.svg)
 
