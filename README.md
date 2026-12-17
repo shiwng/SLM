@@ -1,8 +1,17 @@
-# SLM
+<p align="center">
+  <img src="figures/slm-wordmark.svg" alt="SLM" width="720">
+</p>
+<p align="center"><strong>The IDE for training your models.</strong></p>
+<p align="center">Describe the change. Train a candidate. Test it against the original.</p>
+<p align="center"><a href="#install"><img src="figures/install.svg" alt="Install" width="110"></a></p>
 
-**An IDE to train models.**
+![Improve Model view with the Qwen target, original and candidate scores, and the option to train from examples](figures/improve-model.png)
 
-Connect a frontier model, choose a smaller open-weight model, and describe what it should learn. The frontier model proposes the experiment; the local trainer runs it.
+![Model Lab view with model sources, local runtime selection, and baseline evaluation](figures/model-lab.png)
+
+## Install
+
+Private macOS preview. No installer is published in this repository yet.
 
 ![A frontier recipe and an editable local model feed the trainer, which produces a frozen candidate](figures/training-loop.svg)
 
@@ -50,7 +59,7 @@ $$
 \Delta^\star\big(KK^\top+\lambda K_0K_0^\top+\mu I\big)=RK^\top,\qquad \mu>0 .
 $$
 
-Solve the linear system rather than forming an inverse. Then test whether the changed tensors improve behavior; small residuals alone do not answer that.
+Solve the linear system. A small residual does not establish a behavior change.
 
 ## 3. Train an adapter
 
