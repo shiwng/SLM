@@ -11,7 +11,7 @@
 
 ## Install
 
-Private macOS preview. No installer is published in this repository yet.
+No public installer yet. This repository contains the research README and figures, not the app source.
 
 ![A frontier recipe and an editable local model feed the trainer, which produces a frozen candidate](figures/training-loop.svg)
 
